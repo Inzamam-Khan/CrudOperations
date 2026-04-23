@@ -1,1 +1,3 @@
-<h2>hii</h2>
+export default function Home() {
+  return <></>;
+}
